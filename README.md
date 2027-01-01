@@ -1,4 +1,4 @@
-# GTA Converter (Los Santos RAGE Engine Converter RSC7 GTA V)
+# GTA Converter (Los Santos RAGE Engine Converter)
 
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-0078D4?logo=windows&logoColor=white)
